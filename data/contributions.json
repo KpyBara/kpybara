@@ -1,6 +1,6 @@
 {
   "username": "KpyBara",
-  "updated_at": "2026-12-13T11:16:54.911408+00:00",
+  "updated_at": "2026-12-14T12:00:08.469654+00:00",
   "statistics": {
     "total_level": 18,
     "active_days": 5,
@@ -425,6 +425,10 @@
     },
     {
       "date": "2026-12-07",
+      "level": 0
+    },
+    {
+      "date": "2026-12-14",
       "level": 0
     },
     {
