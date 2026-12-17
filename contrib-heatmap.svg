@@ -4600,10 +4600,10 @@ viewBox="0 0 900 280">
     width="11"
     height="11"
     rx="2"
-    fill="#15151C"
+    fill="#3A0A24"
     style="animation-delay:1.370s"
     data-date="2026-12-15"
-    data-level="0"/>
+    data-level="1"/>
 
 <rect
     class="cell"
@@ -4612,10 +4612,10 @@ viewBox="0 0 900 280">
     width="11"
     height="11"
     rx="2"
-    fill="#15151C"
+    fill="#78083C"
     style="animation-delay:1.405s"
     data-date="2026-12-16"
-    data-level="0"/>
+    data-level="2"/>
 
 <rect
     class="cell"
@@ -4736,7 +4736,7 @@ viewBox="0 0 900 280">
     font-size="12"
     font-weight="bold">
 
-    5 ACTIVE DAYS
+    7 ACTIVE DAYS
 
 </text>
 
@@ -4784,7 +4784,7 @@ viewBox="0 0 900 280">
     font-family="monospace"
     font-size="8">
 
-    UPDATED: 2026-12-16
+    UPDATED: 2026-12-17
 
 </text>
 
